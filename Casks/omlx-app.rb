@@ -1,13 +1,13 @@
 cask "omlx-app" do
-  version "0.8.5"
+  version "0.8.10.dev1"
 
   # Choose the correct DMG for the host macOS (Sequoia vs Tahoe)
   if MacOS.version.to_s.start_with?("26")
-    sha256 "fde2a188deaf4d80ba17a3c1d40723a05db0f90b07a33ddaa030c58d1bd49e39"
-    url "https://github.com/jundot/omlx/releases/download/v0.8.5/oMLX-0.8.5-macos26-27.dmg"
+    sha256 "f17831fc18c3dfe851b4b0edec2c4e988ce9d0b0366f343ebf342c2548db66a4"
+    url "https://github.com/jundot/omlx/releases/download/v0.8.10.dev1/oMLX-0.8.10.dev1-macos26-27.dmg"
   else
-    sha256 "ff087eba871e4394dab2427b296c080e93c139c83cb438e8c7d861193b339e5b"
-    url "https://github.com/jundot/omlx/releases/download/v0.8.5/oMLX-0.8.5-macos15-sequoia.dmg"
+    sha256 "45f39658c1d81146680051e07a87c50462ea8f8f88193a9e814555a2d5336b12"
+    url "https://github.com/jundot/omlx/releases/download/v0.8.10.dev1/oMLX-0.8.10.dev1-macos15-sequoia.dmg"
   end
 
   name "oMLX"
